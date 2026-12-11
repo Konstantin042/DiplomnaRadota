@@ -91,6 +91,12 @@ main{padding-block:28px 56px}
 .chip{display:inline-block;font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid var(--tint-s);color:var(--tint-s);background:rgba(0,0,0,.25)}
 .mode .go{font-family:var(--f-display);text-transform:uppercase;font-weight:800;letter-spacing:.08em;color:var(--tint-s);font-size:17px}
 .corner{position:absolute;top:14px;right:-34px;transform:rotate(45deg);background:var(--tint-s);color:#111;font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.12em;padding:3px 40px}
+/* Етикетите и лентите в ъгъла: текстът се центрира по височината на главните букви, иначе с JetBrains Mono стои малко надолу */
+@supports (text-box:trim-both cap alphabetic){
+  .chip{line-height:1;text-box:trim-both cap alphabetic;padding:7px calc(9px - .12em) 7px 9px}
+  .corner{line-height:1;text-box:trim-both cap alphabetic;padding:7px calc(40px - .12em) 7px 40px}
+  .mode.banner .corner{padding:7px calc(52px - .12em) 7px 52px}
+}
 .t-orange{--tint:rgba(225,29,46,.30);--tint-b:rgba(225,29,46,.4);--tint-s:#FB7185}
 .t-gold{--tint:rgba(56,189,248,.24);--tint-b:rgba(56,189,248,.38);--tint-s:#7DD3FC}
 .t-purple{--tint:rgba(37,99,235,.34);--tint-b:rgba(37,99,235,.45);--tint-s:#60A5FA}
