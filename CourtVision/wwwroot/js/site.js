@@ -16,6 +16,7 @@ const SETTINGS_KEY = "cv-settings";
 const defaultSettings = () => ({
     motion: !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
     help: true,
+    sound: true,
     music: false,
     hideInjured: false,
     light: false,

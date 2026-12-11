@@ -56,8 +56,9 @@ function initPicker(root) {
         const target = abbrs.indexOf(team.abbr);
         let i = 0;
         const steps = CV.reduce ? 0 : 24 + ((target - 24) % abbrs.length + abbrs.length) % abbrs.length;
-        for (let n = 0; n < steps; n++) { draw(i++ % abbrs.length); await CV.sleep(40 + n * 4); }
+        for (let n = 0; n < steps; n++) { draw(i++ % abbrs.length); CV.sound.play("tick"); await CV.sleep(40 + n * 4); }
         draw(target);
+        CV.sound.play("stop");
         const result = modal.querySelector("[data-tp-result]");
         result.querySelector("input[name=team]").value = team.abbr;
         result.querySelector("[data-tp-text]").textContent = `You'll play for the ${team.name} (${team.conference}).`;

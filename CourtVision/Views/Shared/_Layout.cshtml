@@ -42,6 +42,7 @@
               <div class="set-row"><span>Animations<small>Spinning reels and moving effects</small></span><button class="sw" role="switch" data-set="motion" aria-label="Animations"></button></div>
               <div class="set-row"><span>"How to play" pop-up<small>Shows the rules when a game opens</small></span><button class="sw" role="switch" data-set="help" aria-label="How to play pop-up"></button></div>
               <div class="set-row"><span>Hide injured players<small>Current players · live from ESPN</small></span><button class="sw" role="switch" data-set="hideInjured" aria-label="Hide injured players"></button></div>
+              <div class="set-row"><span>Sound effects<small>Buttons, spins and answers</small></span><button class="sw" role="switch" data-set="sound" aria-label="Sound effects"></button></div>
               <div class="set-row"><span>Music<small>"Outstanding" by The Gap Band (YouTube)</small></span><button class="sw" role="switch" data-set="music" aria-label="Music"></button></div>
               <button class="set-reset" id="setReset">Reset to default</button>
             </div>
@@ -97,6 +98,7 @@
     </div>
 
     <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/sound.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
